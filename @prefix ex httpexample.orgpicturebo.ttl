@@ -1,0 +1,32 @@
+@prefix ex: <http://example.org/picturebook/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix schema: <http://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# 그림책 활동지 인스턴스 (업데이트 버전)
+ex:ActivitySheet_002 a ex:ReadingActivity ;
+    # 1. 기본 서지사항
+    dc:title "그림책 제목" ;
+    dc:creator "작가명(글/그림)" ;
+    dc:publisher "출판사" ;
+    ex:readDate "2026-02-15"^^xsd:date ;
+
+    # 2. 주제 키워드 (해시태그 형태)
+    ex:keywords ("#키워드1" "#키워드2" "#키워드3") ;
+
+    # 3. 마음의 울림 (필사)
+    ex:memorableQuote """여기에 잊고 싶지 않은 문장을 정성껏 옮겨 적으세요.""" ;
+
+    # 4. 생각의 마중물 (새롭게 추가된 질문 항목)
+    ex:reflectionQuestion "나의 마음속에도 주인공처럼 숨기고 싶은 '작은 씨앗'이 있나요? 그것은 무엇인가요?" ;
+    ex:reflectionAnswer "질문에 대한 나만의 깊은 답변을 기록하는 자리입니다." ;
+
+    # 5. 나의 이야기 (감상)
+    schema:reviewBody "책을 덮은 뒤 밀려오는 감정을 자유롭게 써보세요." ;
+
+    # 6. 추천 대상
+    ex:recommendedTo "이 책이 꼭 필요한 누군가에게 마음을 전해보세요." ;
+
+    # 문서 규격 및 상태
+    ex:pageSize "A5" ;
+    ex:format "RDF-TTL" .
